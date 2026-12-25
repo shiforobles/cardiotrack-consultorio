@@ -4,6 +4,8 @@ CardioTrack para un consultorio cardiológico chico: médicos, técnica y secret
 
 Por ahora funciona con datos inventados guardados en el navegador. No se conecta a ninguna base real.
 
+**Abrir la app:** https://shiforobles.github.io/cardiotrack-consultorio/ (se actualiza sola con cada cambio en `main`).
+
 ```
 npm install
 npm run dev        # http://127.0.0.1:5173
